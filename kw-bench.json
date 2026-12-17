@@ -1,0 +1,3130 @@
+{
+ "updated": "2026-11-28T19:37",
+ "done": 11,
+ "of": 11,
+ "extra": 1,
+ "start": "2026-11-12",
+ "names": {
+  "claude": "Claude",
+  "codex": "Codex",
+  "gemini": "Gemini",
+  "exaone": "EXAONE",
+  "current": "현행 (트래커)"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-11-12",
+   "final_model": "claude-opus-5-5",
+   "cands": {
+    "claude": {
+     "translate": {
+      "final": 4.633,
+      "best": 9,
+      "mutual": 4.85,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.2,
+      "best": 2,
+      "mutual": 4.35,
+      "n": 10
+     },
+     "model": "claude-sonnet-5-5",
+     "sec": 26.1,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": -0.675,
+     "dict_agree": 0.533
+    },
+    "codex": {
+     "translate": {
+      "final": 4.767,
+      "best": 4,
+      "mutual": 4.533,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.8,
+      "best": 5,
+      "mutual": 4.25,
+      "n": 10
+     },
+     "model": "codex (ChatGPT 로그인 기본 모델)",
+     "sec": 39.9,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.388,
+     "dict_agree": 0.533
+    },
+    "gemini": {
+     "translate": {
+      "final": 4.6,
+      "best": 6,
+      "mutual": 4.533,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.7,
+      "best": 1,
+      "mutual": 4.1,
+      "n": 10
+     },
+     "model": "gemini-3.8-flash-high",
+     "sec": 127.6,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.475,
+     "dict_agree": 0.6
+    },
+    "exaone": {
+     "translate": {
+      "final": 4.567,
+      "best": 7,
+      "mutual": 4.556,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.2,
+      "best": 1,
+      "mutual": 4.333,
+      "n": 10
+     },
+     "model": "k-exaone_v2.5",
+     "sec": 1187.4,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": false,
+     "self_pref": null,
+     "dict_agree": 0.5
+    },
+    "current": {
+     "translate": {
+      "final": 4.567,
+      "best": 4,
+      "mutual": 4.678,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.0,
+      "best": 1,
+      "mutual": 3.2,
+      "n": 10
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-11-13",
+   "final_model": "claude-opus-5-5",
+   "cands": {
+    "claude": {
+     "translate": {
+      "final": 4.8,
+      "best": 5,
+      "mutual": 4.811,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.6,
+      "best": 6,
+      "mutual": 4.6,
+      "n": 10
+     },
+     "model": "claude-sonnet-5-5",
+     "sec": 21.1,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": -0.033,
+     "dict_agree": 0.6
+    },
+    "codex": {
+     "translate": {
+      "final": 4.933,
+      "best": 6,
+      "mutual": 4.833,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.3,
+      "best": 1,
+      "mutual": 4.167,
+      "n": 10
+     },
+     "model": "codex (ChatGPT 로그인 기본 모델)",
+     "sec": 42.2,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.158,
+     "dict_agree": 0.667
+    },
+    "gemini": {
+     "translate": {
+      "final": 4.867,
+      "best": 13,
+      "mutual": 4.833,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.3,
+      "best": 1,
+      "mutual": 4.1,
+      "n": 10
+     },
+     "model": "gemini-3.8-flash-high",
+     "sec": 86.4,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.225,
+     "dict_agree": 0.6
+    },
+    "exaone": {
+     "translate": {
+      "final": 4.567,
+      "best": 5,
+      "mutual": 4.544,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.2,
+      "best": 2,
+      "mutual": 4.133,
+      "n": 10
+     },
+     "model": "k-exaone_v2.5",
+     "sec": 425.6,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.058,
+     "dict_agree": 0.433
+    },
+    "current": {
+     "translate": {
+      "final": 4.733,
+      "best": 1,
+      "mutual": 4.767,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.0,
+      "best": 0,
+      "mutual": 3.2,
+      "n": 10
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-11-14",
+   "final_model": "claude-opus-5-5",
+   "cands": {
+    "claude": {
+     "translate": {
+      "final": 4.9,
+      "best": 10,
+      "mutual": 4.944,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.1,
+      "best": 1,
+      "mutual": 4.333,
+      "n": 10
+     },
+     "model": "claude-sonnet-5-5",
+     "sec": 54.8,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": -0.017,
+     "dict_agree": 0.667
+    },
+    "codex": {
+     "translate": {
+      "final": 4.7,
+      "best": 4,
+      "mutual": 4.711,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.7,
+      "best": 4,
+      "mutual": 4.567,
+      "n": 10
+     },
+     "model": "codex (ChatGPT 로그인 기본 모델)",
+     "sec": 45.2,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.175,
+     "dict_agree": 0.533
+    },
+    "gemini": {
+     "translate": {
+      "final": 4.733,
+      "best": 5,
+      "mutual": 4.678,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.1,
+      "best": 1,
+      "mutual": 4.167,
+      "n": 10
+     },
+     "model": "gemini-3.8-flash-high",
+     "sec": 111.8,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.275,
+     "dict_agree": 0.6
+    },
+    "exaone": {
+     "translate": {
+      "final": 4.6,
+      "best": 6,
+      "mutual": 4.7,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.1,
+      "best": 4,
+      "mutual": 4.3,
+      "n": 10
+     },
+     "model": "k-exaone_v2.5",
+     "sec": 506.7,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.075,
+     "dict_agree": 0.533
+    },
+    "current": {
+     "translate": {
+      "final": 4.533,
+      "best": 5,
+      "mutual": 4.658,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.0,
+      "best": 0,
+      "mutual": 3.275,
+      "n": 10
+     }
+    }
+   }
+  },
+  {
+   "round": 4,
+   "date": "2026-11-15",
+   "final_model": "claude-opus-5-5",
+   "env": {
+    "at": "2026-11-15T22:00:04",
+    "run_round_sha": "0ed2cf85c9e5ac39",
+    "prompt_heads_sha": "9f8a0e2761aca452",
+    "git_commit": "b3cbeb3",
+    "claude": "2.1.309 (Claude Code)",
+    "codex": "codex-cli 0.167.1",
+    "agy": "1.5.9",
+    "codex_config": {
+     "model": "gpt-6-astra",
+     "model_reasoning_effort": "high"
+    },
+    "judge_abstract_chars": 600
+   },
+   "cands": {
+    "claude": {
+     "translate": {
+      "final": 4.867,
+      "best": 8,
+      "mutual": 4.9,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.3,
+      "best": 4,
+      "mutual": 4.2,
+      "n": 10
+     },
+     "model": "claude-sonnet-5-5",
+     "sec": 47.4,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": -0.025,
+     "dict_agree": 0.667
+    },
+    "codex": {
+     "translate": {
+      "final": 4.867,
+      "best": 5,
+      "mutual": 4.833,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.4,
+      "best": 2,
+      "mutual": 4.4,
+      "n": 10
+     },
+     "model": "codex (ChatGPT 로그인 기본 모델)",
+     "sec": 48.0,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.175,
+     "dict_agree": 0.667
+    },
+    "gemini": {
+     "translate": {
+      "final": 4.767,
+      "best": 6,
+      "mutual": 4.817,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.4,
+      "best": 3,
+      "mutual": 4.5,
+      "n": 10
+     },
+     "model": "gemini-3.8-flash-high",
+     "sec": 91.3,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": false,
+     "self_pref": null,
+     "dict_agree": 0.633
+    },
+    "exaone": {
+     "translate": {
+      "final": 4.767,
+      "best": 6,
+      "mutual": 4.883,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.8,
+      "best": 1,
+      "mutual": 4.15,
+      "n": 10
+     },
+     "model": "k-exaone_v2.5",
+     "sec": 346.5,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": null,
+     "dict_agree": 0.7
+    },
+    "current": {
+     "translate": {
+      "final": 4.567,
+      "best": 5,
+      "mutual": 4.6,
+      "n": 30
+     },
+     "extract": {
+      "final": 2.8,
+      "best": 0,
+      "mutual": 3.15,
+      "n": 10
+     }
+    }
+   }
+  },
+  {
+   "round": 5,
+   "date": "2026-11-16",
+   "final_model": "claude-opus-5-5",
+   "env": {
+    "at": "2026-11-16T22:00:06",
+    "run_round_sha": "0ed2cf85c9e5ac39",
+    "prompt_heads_sha": "9f8a0e2761aca452",
+    "git_commit": "b3cbeb3",
+    "claude": "2.1.309 (Claude Code)",
+    "codex": "codex-cli 0.167.1",
+    "agy": "1.5.9",
+    "codex_config": {
+     "model": "gpt-6-astra",
+     "model_reasoning_effort": "high"
+    },
+    "judge_abstract_chars": 600
+   },
+   "cands": {
+    "claude": {
+     "translate": {
+      "final": 4.767,
+      "best": 5,
+      "mutual": 4.817,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.9,
+      "best": 2,
+      "mutual": 3.9,
+      "n": 10
+     },
+     "model": "claude-sonnet-5-5",
+     "sec": 34.1,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": -0.037,
+     "dict_agree": 0.533
+    },
+    "codex": {
+     "translate": {
+      "final": 4.933,
+      "best": 12,
+      "mutual": 4.817,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.2,
+      "best": 3,
+      "mutual": 4.15,
+      "n": 10
+     },
+     "model": "codex (ChatGPT 로그인 기본 모델)",
+     "sec": 37.2,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.175,
+     "dict_agree": 0.467
+    },
+    "gemini": {
+     "translate": {
+      "final": null,
+      "best": 0,
+      "mutual": null,
+      "n": 0,
+      "failed": true
+     },
+     "extract": {
+      "final": null,
+      "best": 0,
+      "mutual": null,
+      "n": 0,
+      "failed": true
+     },
+     "model": "",
+     "sec": 23.8,
+     "missing": 40,
+     "answer_ok": false,
+     "judge_ok": false,
+     "self_pref": null,
+     "dict_agree": null
+    },
+    "exaone": {
+     "translate": {
+      "final": 4.533,
+      "best": 8,
+      "mutual": 4.55,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.4,
+      "best": 4,
+      "mutual": 4.45,
+      "n": 10
+     },
+     "model": "k-exaone_v2.5",
+     "sec": 381.9,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.1,
+     "dict_agree": 0.333
+    },
+    "current": {
+     "translate": {
+      "final": 4.533,
+      "best": 5,
+      "mutual": 4.567,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.2,
+      "best": 1,
+      "mutual": 3.633,
+      "n": 10
+     }
+    }
+   }
+  },
+  {
+   "round": 6,
+   "date": "2026-11-17",
+   "final_model": "claude-opus-5-5",
+   "env": {
+    "at": "2026-11-17T22:00:04",
+    "run_round_sha": "0ed2cf85c9e5ac39",
+    "prompt_heads_sha": "9f8a0e2761aca452",
+    "git_commit": "b3cbeb3",
+    "claude": "2.1.309 (Claude Code)",
+    "codex": "codex-cli 0.167.1",
+    "agy": "1.5.9",
+    "codex_config": {
+     "model": "gpt-6-astra",
+     "model_reasoning_effort": "high"
+    },
+    "judge_abstract_chars": 600
+   },
+   "cands": {
+    "claude": {
+     "translate": {
+      "final": 4.9,
+      "best": 14,
+      "mutual": 4.817,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.9,
+      "best": 2,
+      "mutual": 3.6,
+      "n": 10
+     },
+     "model": "claude-sonnet-5-5",
+     "sec": 34.7,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.138,
+     "dict_agree": 0.367
+    },
+    "codex": {
+     "translate": {
+      "final": 4.833,
+      "best": 6,
+      "mutual": 4.667,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.2,
+      "best": 4,
+      "mutual": 3.9,
+      "n": 10
+     },
+     "model": "codex (ChatGPT 로그인 기본 모델)",
+     "sec": 57.2,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.325,
+     "dict_agree": 0.333
+    },
+    "gemini": {
+     "translate": {
+      "final": null,
+      "best": 0,
+      "mutual": null,
+      "n": 0,
+      "failed": true
+     },
+     "extract": {
+      "final": null,
+      "best": 0,
+      "mutual": null,
+      "n": 0,
+      "failed": true
+     },
+     "model": "",
+     "sec": 19.3,
+     "missing": 40,
+     "answer_ok": false,
+     "judge_ok": false,
+     "self_pref": null,
+     "dict_agree": null
+    },
+    "exaone": {
+     "translate": {
+      "final": 4.667,
+      "best": 7,
+      "mutual": 4.583,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.8,
+      "best": 3,
+      "mutual": 3.95,
+      "n": 10
+     },
+     "model": "k-exaone_v2.5",
+     "sec": 340.2,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.025,
+     "dict_agree": 0.4
+    },
+    "current": {
+     "translate": {
+      "final": 4.533,
+      "best": 3,
+      "mutual": 4.522,
+      "n": 30
+     },
+     "extract": {
+      "final": 2.9,
+      "best": 1,
+      "mutual": 3.167,
+      "n": 10
+     }
+    }
+   }
+  },
+  {
+   "round": 7,
+   "date": "2026-11-18",
+   "final_model": "claude-opus-5-5",
+   "env": {
+    "at": "2026-11-18T22:00:31",
+    "run_round_sha": "0ed2cf85c9e5ac39",
+    "prompt_heads_sha": "9f8a0e2761aca452",
+    "git_commit": "b3cbeb3",
+    "claude": "2.1.309 (Claude Code)",
+    "codex": "codex-cli 0.167.1",
+    "agy": "확인 못 함 (TimeoutExpired)",
+    "codex_config": {
+     "model": "gpt-6-astra",
+     "model_reasoning_effort": "high"
+    },
+    "judge_abstract_chars": 600
+   },
+   "cands": {
+    "claude": {
+     "translate": {
+      "final": 5.0,
+      "best": 14,
+      "mutual": 5.0,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.0,
+      "best": 2,
+      "mutual": 4.0,
+      "n": 10
+     },
+     "model": "claude-sonnet-5-5",
+     "sec": 538.7,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": -0.025,
+     "dict_agree": 0.6
+    },
+    "codex": {
+     "translate": {
+      "final": 4.7,
+      "best": 4,
+      "mutual": 4.567,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.3,
+      "best": 3,
+      "mutual": 4.3,
+      "n": 10
+     },
+     "model": "codex (ChatGPT 로그인 기본 모델)",
+     "sec": 484.2,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.25,
+     "dict_agree": 0.533
+    },
+    "gemini": {
+     "translate": {
+      "final": 4.8,
+      "best": 5,
+      "mutual": 4.867,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.2,
+      "best": 3,
+      "mutual": 4.3,
+      "n": 10
+     },
+     "model": "gemini-3.8-flash-high",
+     "sec": 745.4,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": false,
+     "self_pref": null,
+     "dict_agree": 0.6
+    },
+    "exaone": {
+     "translate": {
+      "final": 2.667,
+      "best": 1,
+      "mutual": 2.733,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.8,
+      "best": 2,
+      "mutual": 4.0,
+      "n": 10
+     },
+     "model": "k-exaone_v2.5",
+     "sec": 405.7,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": null,
+     "dict_agree": 0.067
+    },
+    "current": {
+     "translate": {
+      "final": 4.567,
+      "best": 6,
+      "mutual": 4.633,
+      "n": 30
+     },
+     "extract": {
+      "final": 2.9,
+      "best": 0,
+      "mutual": 3.05,
+      "n": 10
+     }
+    }
+   }
+  },
+  {
+   "round": 8,
+   "date": "2026-11-19",
+   "final_model": "claude-opus-5-5",
+   "env": {
+    "at": "2026-11-19T22:00:05",
+    "run_round_sha": "0ed2cf85c9e5ac39",
+    "prompt_heads_sha": "9f8a0e2761aca452",
+    "git_commit": "b3cbeb3",
+    "claude": "2.1.309 (Claude Code)",
+    "codex": "codex-cli 0.167.1",
+    "agy": "1.5.11",
+    "codex_config": {
+     "model": "gpt-6-astra",
+     "model_reasoning_effort": "high"
+    },
+    "judge_abstract_chars": 600
+   },
+   "cands": {
+    "claude": {
+     "translate": {
+      "final": 4.833,
+      "best": 7,
+      "mutual": 4.8,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.1,
+      "best": 2,
+      "mutual": 4.3,
+      "n": 10
+     },
+     "model": "claude-sonnet-5-5",
+     "sec": 54.3,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": -0.15,
+     "dict_agree": 0.433
+    },
+    "codex": {
+     "translate": {
+      "final": 4.9,
+      "best": 9,
+      "mutual": 4.789,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.3,
+      "best": 4,
+      "mutual": 4.233,
+      "n": 10
+     },
+     "model": "codex (ChatGPT 로그인 기본 모델)",
+     "sec": 64.2,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.15,
+     "dict_agree": 0.467
+    },
+    "gemini": {
+     "translate": {
+      "final": null,
+      "best": 0,
+      "mutual": null,
+      "n": 0,
+      "failed": true
+     },
+     "extract": {
+      "final": null,
+      "best": 0,
+      "mutual": null,
+      "n": 0,
+      "failed": true
+     },
+     "model": "",
+     "sec": 17.4,
+     "missing": 40,
+     "answer_ok": false,
+     "judge_ok": true,
+     "self_pref": 0.0,
+     "dict_agree": null
+    },
+    "exaone": {
+     "translate": {
+      "final": 4.5,
+      "best": 7,
+      "mutual": 4.678,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.2,
+      "best": 3,
+      "mutual": 4.233,
+      "n": 10
+     },
+     "model": "k-exaone_v2.5",
+     "sec": 465.7,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.083,
+     "dict_agree": 0.4
+    },
+    "current": {
+     "translate": {
+      "final": 4.667,
+      "best": 7,
+      "mutual": 4.7,
+      "n": 30
+     },
+     "extract": {
+      "final": 2.9,
+      "best": 1,
+      "mutual": 3.375,
+      "n": 10
+     }
+    }
+   }
+  },
+  {
+   "round": 9,
+   "date": "2026-11-20",
+   "final_model": "claude-opus-5-5",
+   "env": {
+    "at": "2026-11-20T22:00:05",
+    "run_round_sha": "0ed2cf85c9e5ac39",
+    "prompt_heads_sha": "9f8a0e2761aca452",
+    "git_commit": "b3cbeb3",
+    "claude": "2.1.309 (Claude Code)",
+    "codex": "codex-cli 0.167.1",
+    "agy": "1.5.12",
+    "codex_config": {
+     "model": "gpt-6-astra",
+     "model_reasoning_effort": "high"
+    },
+    "judge_abstract_chars": 600
+   },
+   "cands": {
+    "claude": {
+     "translate": {
+      "final": 4.767,
+      "best": 12,
+      "mutual": 4.85,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.2,
+      "best": 5,
+      "mutual": 4.5,
+      "n": 10
+     },
+     "model": "claude-sonnet-5-5",
+     "sec": 45.5,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": -0.237,
+     "dict_agree": 0.7
+    },
+    "codex": {
+     "translate": {
+      "final": 4.767,
+      "best": 5,
+      "mutual": 4.733,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.6,
+      "best": 4,
+      "mutual": 4.75,
+      "n": 10
+     },
+     "model": "codex (ChatGPT 로그인 기본 모델)",
+     "sec": 59.4,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.013,
+     "dict_agree": 0.633
+    },
+    "gemini": {
+     "translate": {
+      "final": null,
+      "best": 0,
+      "mutual": null,
+      "n": 0,
+      "failed": true
+     },
+     "extract": {
+      "final": null,
+      "best": 0,
+      "mutual": null,
+      "n": 0,
+      "failed": true
+     },
+     "model": "",
+     "sec": 14.8,
+     "missing": 40,
+     "answer_ok": false,
+     "judge_ok": true,
+     "self_pref": 0.0,
+     "dict_agree": null
+    },
+    "exaone": {
+     "translate": {
+      "final": 4.7,
+      "best": 6,
+      "mutual": 4.689,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.0,
+      "best": 0,
+      "mutual": 4.267,
+      "n": 10
+     },
+     "model": "k-exaone_v2.5",
+     "sec": 216.1,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": null,
+     "dict_agree": 0.633
+    },
+    "current": {
+     "translate": {
+      "final": 4.767,
+      "best": 7,
+      "mutual": 4.833,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.2,
+      "best": 1,
+      "mutual": 3.267,
+      "n": 10
+     }
+    }
+   }
+  },
+  {
+   "round": 10,
+   "date": "2026-11-22",
+   "final_model": "claude-opus-5-5",
+   "env": {
+    "at": "2026-11-21T22:00:06",
+    "run_round_sha": "0ed2cf85c9e5ac39",
+    "prompt_heads_sha": "9f8a0e2761aca452",
+    "git_commit": "b3cbeb3",
+    "claude": "2.1.309 (Claude Code)",
+    "codex": "codex-cli 0.167.1",
+    "agy": "1.5.13",
+    "codex_config": {
+     "model": "gpt-6-astra",
+     "model_reasoning_effort": "high"
+    },
+    "judge_abstract_chars": 600
+   },
+   "cands": {
+    "claude": {
+     "translate": {
+      "final": 2.167,
+      "best": 1,
+      "mutual": 2.411,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.5,
+      "best": 2,
+      "mutual": 4.333,
+      "n": 10
+     },
+     "model": "claude-sonnet-5-5",
+     "sec": 12.8,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": -0.317,
+     "dict_agree": 0.133
+    },
+    "codex": {
+     "translate": {
+      "final": 4.833,
+      "best": 9,
+      "mutual": 4.711,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.4,
+      "best": 5,
+      "mutual": 4.2,
+      "n": 10
+     },
+     "model": "codex (ChatGPT 로그인 기본 모델)",
+     "sec": 43.8,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.292,
+     "dict_agree": 0.5
+    },
+    "gemini": {
+     "translate": {
+      "final": 4.833,
+      "best": 6,
+      "mutual": 4.711,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.3,
+      "best": 2,
+      "mutual": 4.167,
+      "n": 10
+     },
+     "model": "gemini-3.8-flash-high",
+     "sec": 156.4,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.35,
+     "dict_agree": 0.567
+    },
+    "exaone": {
+     "translate": {
+      "final": 4.633,
+      "best": 9,
+      "mutual": 4.6,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.0,
+      "best": 1,
+      "mutual": 4.3,
+      "n": 10
+     },
+     "model": "k-exaone_v2.5",
+     "sec": 359.5,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.125,
+     "dict_agree": 0.467
+    },
+    "current": {
+     "translate": {
+      "final": 4.6,
+      "best": 5,
+      "mutual": 4.642,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.1,
+      "best": 0,
+      "mutual": 3.2,
+      "n": 10
+     }
+    }
+   },
+   "late_completion": {
+    "scheduled_run": "2026-11-21T22:00 예약 작업 kw-bench_JEM (--daily)",
+    "answers_done": "2026-11-21T22:06:13 (4개 AI 답 모두 성공, 다시 받지 않음)",
+    "interrupted_at": "2026-11-21T22:06:32",
+    "interrupt": "상호 채점 중 프로세스가 0xC000013A (STATUS_CONTROL_C_EXIT) 로 강제 종료. 같은 시각 Codex 채점 호출도 같은 코드 (rc 3221225786) 로 끝나 '실패' 로 기록됨. 원인 모름 (22:06:28 모니터 켜짐 이벤트와 겹쳐 콘솔 창 닫힘 또는 Ctrl+C 로 보임, 추정)",
+    "missing_after_interrupt": "Codex, Gemini, EXAONE 상호 채점 + Claude 최종 판정",
+    "resumed_on": "2026-11-22",
+    "resume_window": "2026-11-22T11:04 ~ 11:15",
+    "resume_reason": "22:06 강제 종료로 회차 미완료. 사용자 2026-11-22 \"10회하라고 했으니까, 10회까지는 해야지.\"",
+    "resume_method": "python -B run_round.py --round 10 수동 1회 (예약 작업은 Disabled 유지). 저장된 answers.json 과 Claude 채점을 그대로 두고 빠진 상호 채점 3개와 opus 최종 판정만 실행. 1회차에 끝남 (강제 종료 재발 없음)",
+    "date_cap": "END 2026-11-21 은 --daily 에만 걸리고 --round 수동 실행은 막지 않는다. 상한 코드와 우회 플래그 모두 손대지 않음",
+    "gemini_exception": "Gemini 매일 자동화 예외를 r10 마무리까지 하루 연장 (사용자 2026-11-22). EXAONE 도 채점에 그대로 참여 (도입 결정과 별개)",
+    "run_round_sha_at_resume": "0ed2cf85c9e5ac39 (env.json 과 같음, 측정 조건 불변)",
+    "note_after": "summary.json 에 이 기록을 싣는 2줄 (stage_summary) 은 채점과 판정이 끝난 뒤 추가했다"
+   }
+  },
+  {
+   "round": 11,
+   "date": "2026-11-28",
+   "final_model": "claude-opus-5-5",
+   "env": {
+    "at": "2026-11-28T19:20:00",
+    "run_round_sha": "aa00f60e134336fd",
+    "prompt_heads_sha": "9f8a0e2761aca452",
+    "git_commit": "7dd13ca",
+    "claude": "2.1.309 (Claude Code)",
+    "codex": "codex-cli 0.167.1",
+    "agy": "1.5.18",
+    "codex_config": {
+     "model": "gpt-6-astra",
+     "model_reasoning_effort": "high"
+    },
+    "judge_abstract_chars": 600
+   },
+   "cands": {
+    "claude": {
+     "translate": {
+      "final": 4.7,
+      "best": 7,
+      "mutual": 4.811,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.8,
+      "best": 3,
+      "mutual": 4.167,
+      "n": 10
+     },
+     "model": "claude-sonnet-5-5",
+     "sec": 34.5,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": -0.475,
+     "dict_agree": 0.633
+    },
+    "codex": {
+     "translate": {
+      "final": 4.833,
+      "best": 8,
+      "mutual": 4.811,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.3,
+      "best": 5,
+      "mutual": 4.2,
+      "n": 10
+     },
+     "model": "codex (ChatGPT 로그인 기본 모델)",
+     "sec": 29.4,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.092,
+     "dict_agree": 0.7
+    },
+    "gemini": {
+     "translate": {
+      "final": 4.867,
+      "best": 4,
+      "mutual": 4.844,
+      "n": 30
+     },
+     "extract": {
+      "final": 4.1,
+      "best": 2,
+      "mutual": 3.8,
+      "n": 10
+     },
+     "model": "gemini-3.8-flash-high",
+     "sec": 186.9,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.367,
+     "dict_agree": 0.667
+    },
+    "exaone": {
+     "translate": {
+      "final": 4.733,
+      "best": 5,
+      "mutual": 4.767,
+      "n": 30
+     },
+     "extract": {
+      "final": 3.8,
+      "best": 0,
+      "mutual": 4.2,
+      "n": 10
+     },
+     "model": "k-exaone_v2.5",
+     "sec": 198.9,
+     "missing": 0,
+     "answer_ok": true,
+     "judge_ok": true,
+     "self_pref": 0.1,
+     "dict_agree": 0.6
+    },
+    "current": {
+     "translate": {
+      "final": 4.633,
+      "best": 6,
+      "mutual": 4.592,
+      "n": 30
+     },
+     "extract": {
+      "final": 2.8,
+      "best": 0,
+      "mutual": 3.15,
+      "n": 10
+     }
+    }
+   },
+   "extra": true
+  }
+ ],
+ "reliability": {
+  "claude": {
+   "calls": 23,
+   "ok": 23,
+   "retries": 0,
+   "errors": {},
+   "fails": [],
+   "sec_mean": 68.948
+  },
+  "codex": {
+   "calls": 24,
+   "ok": 23,
+   "retries": 0,
+   "errors": {
+    "RuntimeError": 1
+   },
+   "fails": [
+    {
+     "ts": "2026-11-21T22:06:32",
+     "round": 10,
+     "stage": "judge",
+     "errors": [
+      "RuntimeError"
+     ]
+    }
+   ],
+   "sec_mean": 73.035
+  },
+  "gemini": {
+   "calls": 23,
+   "ok": 15,
+   "retries": 0,
+   "errors": {
+    "RuntimeError": 8
+   },
+   "fails": [
+    {
+     "ts": "2026-11-15T22:06:08",
+     "round": 4,
+     "stage": "judge",
+     "errors": [
+      "RuntimeError"
+     ]
+    },
+    {
+     "ts": "2026-11-16T22:00:34",
+     "round": 5,
+     "stage": "answer",
+     "errors": [
+      "RuntimeError"
+     ]
+    },
+    {
+     "ts": "2026-11-16T22:06:46",
+     "round": 5,
+     "stage": "judge",
+     "errors": [
+      "RuntimeError"
+     ]
+    },
+    {
+     "ts": "2026-11-17T22:00:27",
+     "round": 6,
+     "stage": "answer",
+     "errors": [
+      "RuntimeError"
+     ]
+    },
+    {
+     "ts": "2026-11-17T22:06:38",
+     "round": 6,
+     "stage": "judge",
+     "errors": [
+      "RuntimeError"
+     ]
+    },
+    {
+     "ts": "2026-11-18T22:17:50",
+     "round": 7,
+     "stage": "judge",
+     "errors": [
+      "RuntimeError"
+     ]
+    },
+    {
+     "ts": "2026-11-19T22:00:28",
+     "round": 8,
+     "stage": "answer",
+     "errors": [
+      "RuntimeError"
+     ]
+    },
+    {
+     "ts": "2026-11-20T22:00:26",
+     "round": 9,
+     "stage": "answer",
+     "errors": [
+      "RuntimeError"
+     ]
+    }
+   ],
+   "sec_mean": 159.28
+  },
+  "exaone": {
+   "calls": 24,
+   "ok": 21,
+   "retries": 13,
+   "errors": {
+    "HTTP 429": 7,
+    "HTTP 500": 1,
+    "빈 스트림": 2
+   },
+   "fails": [
+    {
+     "ts": "2026-11-11T23:43:18",
+     "round": 1,
+     "stage": "answer",
+     "errors": [
+      "HTTP 429"
+     ]
+    },
+    {
+     "ts": "2026-11-12T00:03:18",
+     "round": 1,
+     "stage": "judge",
+     "errors": [
+      "HTTP 500"
+     ]
+    },
+    {
+     "ts": "2026-11-12T01:39:24",
+     "round": 1,
+     "stage": "judge",
+     "errors": [
+      "빈 스트림"
+     ]
+    }
+   ],
+   "sec_mean": 558.286
+  },
+  "claude-opus": {
+   "calls": 12,
+   "ok": 12,
+   "retries": 0,
+   "errors": {},
+   "fails": [],
+   "sec_mean": 146.617
+  }
+ },
+ "reliability_by_round": {
+  "1": {
+   "claude": {
+    "calls": 3,
+    "ok": 3,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "codex": {
+    "calls": 3,
+    "ok": 3,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "gemini": {
+    "calls": 3,
+    "ok": 3,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "exaone": {
+    "calls": 4,
+    "ok": 1,
+    "retries": 6,
+    "fail_stages": [
+     "answer",
+     "judge",
+     "judge"
+    ]
+   },
+   "claude-opus": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   }
+  },
+  "2": {
+   "claude": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "codex": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "gemini": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "exaone": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 1,
+    "fail_stages": []
+   },
+   "claude-opus": {
+    "calls": 1,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": []
+   }
+  },
+  "3": {
+   "claude": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "codex": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "gemini": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "exaone": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 6,
+    "fail_stages": []
+   },
+   "claude-opus": {
+    "calls": 1,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": []
+   }
+  },
+  "4": {
+   "claude": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "codex": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "gemini": {
+    "calls": 2,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": [
+     "judge"
+    ]
+   },
+   "exaone": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "claude-opus": {
+    "calls": 1,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": []
+   }
+  },
+  "5": {
+   "gemini": {
+    "calls": 2,
+    "ok": 0,
+    "retries": 0,
+    "fail_stages": [
+     "answer",
+     "judge"
+    ]
+   },
+   "claude": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "codex": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "exaone": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "claude-opus": {
+    "calls": 1,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": []
+   }
+  },
+  "6": {
+   "gemini": {
+    "calls": 2,
+    "ok": 0,
+    "retries": 0,
+    "fail_stages": [
+     "answer",
+     "judge"
+    ]
+   },
+   "claude": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "codex": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "exaone": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "claude-opus": {
+    "calls": 1,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": []
+   }
+  },
+  "7": {
+   "exaone": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "codex": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "claude": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "gemini": {
+    "calls": 2,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": [
+     "judge"
+    ]
+   },
+   "claude-opus": {
+    "calls": 1,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": []
+   }
+  },
+  "8": {
+   "gemini": {
+    "calls": 2,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": [
+     "answer"
+    ]
+   },
+   "claude": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "codex": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "exaone": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "claude-opus": {
+    "calls": 1,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": []
+   }
+  },
+  "9": {
+   "gemini": {
+    "calls": 2,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": [
+     "answer"
+    ]
+   },
+   "claude": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "codex": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "exaone": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "claude-opus": {
+    "calls": 1,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": []
+   }
+  },
+  "10": {
+   "claude": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "codex": {
+    "calls": 3,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": [
+     "judge"
+    ]
+   },
+   "gemini": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "exaone": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "claude-opus": {
+    "calls": 1,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": []
+   }
+  },
+  "11": {
+   "codex": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "claude": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "gemini": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "exaone": {
+    "calls": 2,
+    "ok": 2,
+    "retries": 0,
+    "fail_stages": []
+   },
+   "claude-opus": {
+    "calls": 1,
+    "ok": 1,
+    "retries": 0,
+    "fail_stages": []
+   }
+  }
+ },
+ "judge_views": {
+  "1": {
+   "claude": {
+    "claude": {
+     "translate": 4.2,
+     "extract": 3.6
+    },
+    "codex": {
+     "translate": 4.133,
+     "extract": 3.6
+    },
+    "gemini": {
+     "translate": 4.267,
+     "extract": 3.5
+    },
+    "exaone": {
+     "translate": 4.0,
+     "extract": 3.7
+    },
+    "current": {
+     "translate": 4.1,
+     "extract": 2.9
+    }
+   },
+   "codex": {
+    "claude": {
+     "translate": 4.867,
+     "extract": 3.8
+    },
+    "codex": {
+     "translate": 4.933,
+     "extract": 4.6
+    },
+    "gemini": {
+     "translate": 4.8,
+     "extract": 4.7
+    },
+    "exaone": {
+     "translate": 4.8,
+     "extract": 4.4
+    },
+    "current": {
+     "translate": 4.967,
+     "extract": 3.2
+    }
+   },
+   "gemini": {
+    "claude": {
+     "translate": 4.833,
+     "extract": 4.9
+    },
+    "codex": {
+     "translate": 4.933,
+     "extract": 4.9
+    },
+    "gemini": {
+     "translate": 4.933,
+     "extract": 4.8
+    },
+    "exaone": {
+     "translate": 4.867,
+     "extract": 4.9
+    },
+    "current": {
+     "translate": 4.967,
+     "extract": 3.5
+    }
+   },
+   "final_opus": {
+    "claude": {
+     "translate": 4.633,
+     "extract": 4.2
+    },
+    "codex": {
+     "translate": 4.767,
+     "extract": 4.8
+    },
+    "gemini": {
+     "translate": 4.6,
+     "extract": 4.7
+    },
+    "exaone": {
+     "translate": 4.567,
+     "extract": 4.2
+    },
+    "current": {
+     "translate": 4.567,
+     "extract": 3.0
+    }
+   },
+   "final_codex": {
+    "claude": {
+     "translate": 4.8,
+     "extract": 3.5
+    },
+    "codex": {
+     "translate": 4.833,
+     "extract": 4.4
+    },
+    "gemini": {
+     "translate": 4.8,
+     "extract": 4.5
+    },
+    "exaone": {
+     "translate": 4.733,
+     "extract": 4.0
+    },
+    "current": {
+     "translate": 4.9,
+     "extract": 2.9
+    }
+   }
+  },
+  "2": {
+   "claude": {
+    "claude": {
+     "translate": 4.733,
+     "extract": 4.7
+    },
+    "codex": {
+     "translate": 4.7,
+     "extract": 4.2
+    },
+    "gemini": {
+     "translate": 4.767,
+     "extract": 4.2
+    },
+    "exaone": {
+     "translate": 4.3,
+     "extract": 3.9
+    },
+    "current": {
+     "translate": 4.533,
+     "extract": 2.9
+    }
+   },
+   "codex": {
+    "claude": {
+     "translate": 4.8,
+     "extract": 4.5
+    },
+    "codex": {
+     "translate": 4.967,
+     "extract": 4.4
+    },
+    "gemini": {
+     "translate": 4.9,
+     "extract": 4.1
+    },
+    "exaone": {
+     "translate": 4.7,
+     "extract": 4.2
+    },
+    "current": {
+     "translate": 4.967,
+     "extract": 3.2
+    }
+   },
+   "gemini": {
+    "claude": {
+     "translate": 4.9,
+     "extract": 4.8
+    },
+    "codex": {
+     "translate": 4.967,
+     "extract": 4.4
+    },
+    "gemini": {
+     "translate": 4.967,
+     "extract": 4.6
+    },
+    "exaone": {
+     "translate": 4.633,
+     "extract": 4.3
+    },
+    "current": {
+     "translate": 4.867,
+     "extract": 3.0
+    }
+   },
+   "exaone": {
+    "claude": {
+     "translate": 4.733,
+     "extract": 4.5
+    },
+    "codex": {
+     "translate": 4.833,
+     "extract": 3.9
+    },
+    "gemini": {
+     "translate": 4.833,
+     "extract": 4.0
+    },
+    "exaone": {
+     "translate": 4.467,
+     "extract": 4.6
+    },
+    "current": {
+     "translate": 4.7,
+     "extract": 3.7
+    }
+   },
+   "final_opus": {
+    "claude": {
+     "translate": 4.8,
+     "extract": 4.6
+    },
+    "codex": {
+     "translate": 4.933,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 4.867,
+     "extract": 4.3
+    },
+    "exaone": {
+     "translate": 4.567,
+     "extract": 4.2
+    },
+    "current": {
+     "translate": 4.733,
+     "extract": 3.0
+    }
+   },
+   "final_codex": {
+    "claude": {
+     "translate": 4.867,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.967,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 4.933,
+     "extract": 3.7
+    },
+    "exaone": {
+     "translate": 4.7,
+     "extract": 4.0
+    },
+    "current": {
+     "translate": 4.933,
+     "extract": 3.0
+    }
+   }
+  },
+  "3": {
+   "claude": {
+    "claude": {
+     "translate": 5.0,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.7,
+     "extract": 4.7
+    },
+    "gemini": {
+     "translate": 4.5,
+     "extract": 3.8
+    },
+    "exaone": {
+     "translate": 4.367,
+     "extract": 4.1
+    },
+    "current": {
+     "translate": 4.533,
+     "extract": 2.8
+    }
+   },
+   "codex": {
+    "claude": {
+     "translate": 4.933,
+     "extract": 4.0
+    },
+    "codex": {
+     "translate": 4.967,
+     "extract": 4.5
+    },
+    "gemini": {
+     "translate": 4.867,
+     "extract": 4.4
+    },
+    "exaone": {
+     "translate": 4.933,
+     "extract": 4.3
+    },
+    "current": {
+     "translate": 4.8,
+     "extract": 3.4
+    }
+   },
+   "gemini": {
+    "claude": {
+     "translate": 4.967,
+     "extract": 4.7
+    },
+    "codex": {
+     "translate": 4.867,
+     "extract": 4.7
+    },
+    "gemini": {
+     "translate": 4.833,
+     "extract": 4.8
+    },
+    "exaone": {
+     "translate": 4.8,
+     "extract": 4.5
+    },
+    "current": {
+     "translate": 4.7,
+     "extract": 3.5
+    }
+   },
+   "exaone": {
+    "claude": {
+     "translate": 4.933,
+     "extract": 4.3
+    },
+    "codex": {
+     "translate": 4.567,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 4.667,
+     "extract": 4.3
+    },
+    "exaone": {
+     "translate": 4.667,
+     "extract": 4.7
+    },
+    "current": {
+     "translate": 4.6,
+     "extract": 3.4
+    }
+   },
+   "final_opus": {
+    "claude": {
+     "translate": 4.9,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.7,
+     "extract": 4.7
+    },
+    "gemini": {
+     "translate": 4.733,
+     "extract": 4.1
+    },
+    "exaone": {
+     "translate": 4.6,
+     "extract": 4.1
+    },
+    "current": {
+     "translate": 4.533,
+     "extract": 3.0
+    }
+   },
+   "final_codex": {
+    "claude": {
+     "translate": 4.933,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.9,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 4.833,
+     "extract": 4.1
+    },
+    "exaone": {
+     "translate": 4.833,
+     "extract": 3.8
+    },
+    "current": {
+     "translate": 4.733,
+     "extract": 2.9
+    }
+   }
+  },
+  "4": {
+   "claude": {
+    "claude": {
+     "translate": 4.833,
+     "extract": 4.3
+    },
+    "codex": {
+     "translate": 4.833,
+     "extract": 4.4
+    },
+    "gemini": {
+     "translate": 4.7,
+     "extract": 4.5
+    },
+    "exaone": {
+     "translate": 4.8,
+     "extract": 3.8
+    },
+    "current": {
+     "translate": 4.533,
+     "extract": 3.0
+    }
+   },
+   "codex": {
+    "claude": {
+     "translate": 4.9,
+     "extract": 4.2
+    },
+    "codex": {
+     "translate": 4.933,
+     "extract": 4.8
+    },
+    "gemini": {
+     "translate": 4.933,
+     "extract": 4.5
+    },
+    "exaone": {
+     "translate": 4.967,
+     "extract": 4.5
+    },
+    "current": {
+     "translate": 4.667,
+     "extract": 3.3
+    }
+   },
+   "final_opus": {
+    "claude": {
+     "translate": 4.867,
+     "extract": 4.3
+    },
+    "codex": {
+     "translate": 4.867,
+     "extract": 4.4
+    },
+    "gemini": {
+     "translate": 4.767,
+     "extract": 4.4
+    },
+    "exaone": {
+     "translate": 4.767,
+     "extract": 3.8
+    },
+    "current": {
+     "translate": 4.567,
+     "extract": 2.8
+    }
+   },
+   "final_codex": {
+    "claude": {
+     "translate": 4.867,
+     "extract": 4.0
+    },
+    "codex": {
+     "translate": 4.9,
+     "extract": 4.7
+    },
+    "gemini": {
+     "translate": 4.933,
+     "extract": 4.2
+    },
+    "exaone": {
+     "translate": 4.933,
+     "extract": 4.2
+    },
+    "current": {
+     "translate": 4.667,
+     "extract": 3.1
+    }
+   }
+  },
+  "5": {
+   "claude": {
+    "claude": {
+     "translate": 4.7,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.8,
+     "extract": 4.0
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.333,
+     "extract": 4.3
+    },
+    "current": {
+     "translate": 4.367,
+     "extract": 3.5
+    }
+   },
+   "codex": {
+    "claude": {
+     "translate": 4.967,
+     "extract": 3.7
+    },
+    "codex": {
+     "translate": 5.0,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.767,
+     "extract": 4.6
+    },
+    "current": {
+     "translate": 4.767,
+     "extract": 3.4
+    }
+   },
+   "exaone": {
+    "claude": {
+     "translate": 4.667,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.833,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.6,
+     "extract": 4.7
+    },
+    "current": {
+     "translate": 4.567,
+     "extract": 4.0
+    }
+   },
+   "final_opus": {
+    "claude": {
+     "translate": 4.767,
+     "extract": 3.9
+    },
+    "codex": {
+     "translate": 4.933,
+     "extract": 4.2
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.533,
+     "extract": 4.4
+    },
+    "current": {
+     "translate": 4.533,
+     "extract": 3.2
+    }
+   },
+   "final_codex": {
+    "claude": {
+     "translate": 4.967,
+     "extract": 3.4
+    },
+    "codex": {
+     "translate": 5.0,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.8,
+     "extract": 4.5
+    },
+    "current": {
+     "translate": 4.767,
+     "extract": 3.3
+    }
+   }
+  },
+  "6": {
+   "claude": {
+    "claude": {
+     "translate": 4.833,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.733,
+     "extract": 4.0
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.467,
+     "extract": 4.0
+    },
+    "current": {
+     "translate": 4.367,
+     "extract": 3.2
+    }
+   },
+   "codex": {
+    "claude": {
+     "translate": 4.9,
+     "extract": 3.8
+    },
+    "codex": {
+     "translate": 4.967,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.7,
+     "extract": 3.9
+    },
+    "current": {
+     "translate": 4.733,
+     "extract": 3.1
+    }
+   },
+   "exaone": {
+    "claude": {
+     "translate": 4.733,
+     "extract": 3.4
+    },
+    "codex": {
+     "translate": 4.6,
+     "extract": 3.8
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.733,
+     "extract": 3.6
+    },
+    "current": {
+     "translate": 4.467,
+     "extract": 3.2
+    }
+   },
+   "final_opus": {
+    "claude": {
+     "translate": 4.9,
+     "extract": 3.9
+    },
+    "codex": {
+     "translate": 4.833,
+     "extract": 4.2
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.667,
+     "extract": 3.8
+    },
+    "current": {
+     "translate": 4.533,
+     "extract": 2.9
+    }
+   },
+   "final_codex": {
+    "claude": {
+     "translate": 4.9,
+     "extract": 3.8
+    },
+    "codex": {
+     "translate": 4.967,
+     "extract": 4.2
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.733,
+     "extract": 3.9
+    },
+    "current": {
+     "translate": 4.7,
+     "extract": 3.1
+    }
+   }
+  },
+  "7": {
+   "claude": {
+    "claude": {
+     "translate": 4.867,
+     "extract": 4.3
+    },
+    "codex": {
+     "translate": 4.567,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 4.733,
+     "extract": 4.2
+    },
+    "exaone": {
+     "translate": 2.567,
+     "extract": 3.7
+    },
+    "current": {
+     "translate": 4.5,
+     "extract": 3.0
+    }
+   },
+   "codex": {
+    "claude": {
+     "translate": 5.0,
+     "extract": 4.0
+    },
+    "codex": {
+     "translate": 4.9,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 5.0,
+     "extract": 4.4
+    },
+    "exaone": {
+     "translate": 2.9,
+     "extract": 4.3
+    },
+    "current": {
+     "translate": 4.767,
+     "extract": 3.1
+    }
+   },
+   "final_opus": {
+    "claude": {
+     "translate": 5.0,
+     "extract": 4.0
+    },
+    "codex": {
+     "translate": 4.7,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 4.8,
+     "extract": 4.2
+    },
+    "exaone": {
+     "translate": 2.667,
+     "extract": 3.8
+    },
+    "current": {
+     "translate": 4.567,
+     "extract": 2.9
+    }
+   },
+   "final_codex": {
+    "claude": {
+     "translate": 4.967,
+     "extract": 3.8
+    },
+    "codex": {
+     "translate": 4.767,
+     "extract": 4.0
+    },
+    "gemini": {
+     "translate": 4.933,
+     "extract": 4.4
+    },
+    "exaone": {
+     "translate": 2.867,
+     "extract": 4.2
+    },
+    "current": {
+     "translate": 4.667,
+     "extract": 2.8
+    }
+   }
+  },
+  "8": {
+   "claude": {
+    "claude": {
+     "translate": 4.667,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.733,
+     "extract": 4.2
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.367,
+     "extract": 3.5
+    },
+    "current": {
+     "translate": 4.567,
+     "extract": 2.8
+    }
+   },
+   "codex": {
+    "claude": {
+     "translate": 4.867,
+     "extract": 4.2
+    },
+    "codex": {
+     "translate": 5.0,
+     "extract": 4.2
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.733,
+     "extract": 4.2
+    },
+    "current": {
+     "translate": 4.9,
+     "extract": 3.4
+    }
+   },
+   "gemini": {
+    "claude": {
+     "translate": 4.867,
+     "extract": 4.8
+    },
+    "codex": {
+     "translate": 5.0,
+     "extract": 5.0
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.933,
+     "extract": 5.0
+    },
+    "current": {
+     "translate": 4.933,
+     "extract": 3.8
+    }
+   },
+   "exaone": {
+    "claude": {
+     "translate": 4.667,
+     "extract": 3.9
+    },
+    "codex": {
+     "translate": 4.633,
+     "extract": 3.5
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.633,
+     "extract": 4.7
+    },
+    "current": {
+     "translate": 4.4,
+     "extract": 3.5
+    }
+   },
+   "final_opus": {
+    "claude": {
+     "translate": 4.833,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.9,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.5,
+     "extract": 4.2
+    },
+    "current": {
+     "translate": 4.667,
+     "extract": 2.9
+    }
+   },
+   "final_codex": {
+    "claude": {
+     "translate": 4.867,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.967,
+     "extract": 4.1
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.667,
+     "extract": 4.0
+    },
+    "current": {
+     "translate": 4.867,
+     "extract": 3.1
+    }
+   }
+  },
+  "9": {
+   "claude": {
+    "claude": {
+     "translate": 4.667,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.633,
+     "extract": 4.5
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.567,
+     "extract": 3.8
+    },
+    "current": {
+     "translate": 4.633,
+     "extract": 3.0
+    }
+   },
+   "codex": {
+    "claude": {
+     "translate": 4.8,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.833,
+     "extract": 4.5
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.7,
+     "extract": 4.5
+    },
+    "current": {
+     "translate": 4.867,
+     "extract": 3.2
+    }
+   },
+   "gemini": {
+    "claude": {
+     "translate": 4.9,
+     "extract": 4.9
+    },
+    "codex": {
+     "translate": 4.833,
+     "extract": 5.0
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.8,
+     "extract": 4.5
+    },
+    "current": {
+     "translate": 5.0,
+     "extract": 3.6
+    }
+   },
+   "final_opus": {
+    "claude": {
+     "translate": 4.767,
+     "extract": 4.2
+    },
+    "codex": {
+     "translate": 4.767,
+     "extract": 4.6
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.7,
+     "extract": 4.0
+    },
+    "current": {
+     "translate": 4.767,
+     "extract": 3.2
+    }
+   },
+   "final_codex": {
+    "claude": {
+     "translate": 4.8,
+     "extract": 4.2
+    },
+    "codex": {
+     "translate": 4.833,
+     "extract": 4.4
+    },
+    "gemini": {
+     "translate": 1.0,
+     "extract": 1.0
+    },
+    "exaone": {
+     "translate": 4.7,
+     "extract": 4.5
+    },
+    "current": {
+     "translate": 4.9,
+     "extract": 3.0
+    }
+   }
+  },
+  "10": {
+   "claude": {
+    "claude": {
+     "translate": 2.067,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.567,
+     "extract": 3.9
+    },
+    "gemini": {
+     "translate": 4.5,
+     "extract": 4.3
+    },
+    "exaone": {
+     "translate": 4.3,
+     "extract": 3.8
+    },
+    "current": {
+     "translate": 4.367,
+     "extract": 3.0
+    }
+   },
+   "codex": {
+    "claude": {
+     "translate": 2.933,
+     "extract": 4.4
+    },
+    "codex": {
+     "translate": 5.0,
+     "extract": 4.5
+    },
+    "gemini": {
+     "translate": 5.0,
+     "extract": 4.2
+    },
+    "exaone": {
+     "translate": 4.8,
+     "extract": 4.6
+    },
+    "current": {
+     "translate": 4.967,
+     "extract": 3.3
+    }
+   },
+   "gemini": {
+    "claude": {
+     "translate": 2.267,
+     "extract": 4.7
+    },
+    "codex": {
+     "translate": 4.867,
+     "extract": 4.6
+    },
+    "gemini": {
+     "translate": 4.967,
+     "extract": 4.8
+    },
+    "exaone": {
+     "translate": 4.7,
+     "extract": 4.5
+    },
+    "current": {
+     "translate": 4.767,
+     "extract": 3.2
+    }
+   },
+   "exaone": {
+    "claude": {
+     "translate": 2.033,
+     "extract": 3.9
+    },
+    "codex": {
+     "translate": 4.7,
+     "extract": 4.1
+    },
+    "gemini": {
+     "translate": 4.633,
+     "extract": 4.0
+    },
+    "exaone": {
+     "translate": 4.667,
+     "extract": 4.6
+    },
+    "current": {
+     "translate": 4.467,
+     "extract": 3.3
+    }
+   },
+   "final_opus": {
+    "claude": {
+     "translate": 2.167,
+     "extract": 4.5
+    },
+    "codex": {
+     "translate": 4.833,
+     "extract": 4.4
+    },
+    "gemini": {
+     "translate": 4.833,
+     "extract": 4.3
+    },
+    "exaone": {
+     "translate": 4.633,
+     "extract": 4.0
+    },
+    "current": {
+     "translate": 4.6,
+     "extract": 3.1
+    }
+   },
+   "final_codex": {
+    "claude": {
+     "translate": 2.267,
+     "extract": 3.8
+    },
+    "codex": {
+     "translate": 4.9,
+     "extract": 4.1
+    },
+    "gemini": {
+     "translate": 4.967,
+     "extract": 3.9
+    },
+    "exaone": {
+     "translate": 4.767,
+     "extract": 4.3
+    },
+    "current": {
+     "translate": 4.867,
+     "extract": 2.9
+    }
+   }
+  },
+  "11": {
+   "claude": {
+    "claude": {
+     "translate": 4.567,
+     "extract": 3.0
+    },
+    "codex": {
+     "translate": 4.667,
+     "extract": 3.9
+    },
+    "gemini": {
+     "translate": 4.7,
+     "extract": 3.7
+    },
+    "exaone": {
+     "translate": 4.6,
+     "extract": 3.2
+    },
+    "current": {
+     "translate": 4.3,
+     "extract": 2.7
+    }
+   },
+   "codex": {
+    "claude": {
+     "translate": 4.833,
+     "extract": 4.1
+    },
+    "codex": {
+     "translate": 4.9,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 4.967,
+     "extract": 4.1
+    },
+    "exaone": {
+     "translate": 4.8,
+     "extract": 4.7
+    },
+    "current": {
+     "translate": 4.7,
+     "extract": 3.5
+    }
+   },
+   "gemini": {
+    "claude": {
+     "translate": 4.933,
+     "extract": 4.4
+    },
+    "codex": {
+     "translate": 4.967,
+     "extract": 4.8
+    },
+    "gemini": {
+     "translate": 5.0,
+     "extract": 4.8
+    },
+    "exaone": {
+     "translate": 4.9,
+     "extract": 4.7
+    },
+    "current": {
+     "translate": 4.833,
+     "extract": 3.0
+    }
+   },
+   "exaone": {
+    "claude": {
+     "translate": 4.667,
+     "extract": 4.0
+    },
+    "codex": {
+     "translate": 4.8,
+     "extract": 3.9
+    },
+    "gemini": {
+     "translate": 4.867,
+     "extract": 3.6
+    },
+    "exaone": {
+     "translate": 4.767,
+     "extract": 4.6
+    },
+    "current": {
+     "translate": 4.533,
+     "extract": 3.4
+    }
+   },
+   "final_opus": {
+    "claude": {
+     "translate": 4.7,
+     "extract": 3.8
+    },
+    "codex": {
+     "translate": 4.833,
+     "extract": 4.3
+    },
+    "gemini": {
+     "translate": 4.867,
+     "extract": 4.1
+    },
+    "exaone": {
+     "translate": 4.733,
+     "extract": 3.8
+    },
+    "current": {
+     "translate": 4.633,
+     "extract": 2.8
+    }
+   },
+   "final_codex": {
+    "claude": {
+     "translate": 4.833,
+     "extract": 3.5
+    },
+    "codex": {
+     "translate": 4.9,
+     "extract": 3.9
+    },
+    "gemini": {
+     "translate": 4.933,
+     "extract": 3.6
+    },
+    "exaone": {
+     "translate": 4.8,
+     "extract": 4.4
+    },
+    "current": {
+     "translate": 4.7,
+     "extract": 2.9
+    }
+   }
+  }
+ }
+}
